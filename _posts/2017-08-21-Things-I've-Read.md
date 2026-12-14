@@ -27,6 +27,7 @@ With the start of my junior year of college, I began a new series of posts. Here
 
 ## 2026
 
+- [The Left Hand of Darkness](/details/2026-12-14-left-hand-darkness)
 - [Her Body And Other Parties](/details/2026-09-18-her-body-and)
 - [The Hero of Ages](/details/2026-07-15-hero-ages)
 - [The Well of Ascension](/details/2026-01-20-well-ascension)
