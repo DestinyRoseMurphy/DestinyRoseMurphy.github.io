@@ -34,6 +34,7 @@ I love Shakespeare. I read almost all the histories in college and fell in love,
 			<li>Much Ado About Nothing</li>
 				<ul>
   				<li>2017 - The Globe (my first ever live Shakespeare!)</li>
+  				<li>2026 - Winter Garden Theatre (Tom Hiddleston and Hayley Atwell play an absolute spectacle of Beatrice and Benedick; there is no nuance in this production but it was fun)</li>
 				</ul>
 			<li>The Taming of the Shrew</li>
 				<ul>
